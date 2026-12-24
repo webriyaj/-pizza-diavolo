@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Pizza Diavolo — Italian-style pizza and food in Budhanilkantha, Kathmandu.">
+<title>Pizza Diavolo | Budhanilkantha</title>
+<style>
+:root{--ink:#1d211d;--muted:#6c716b;--cream:#f7f4ec;--paper:#fffdf8;--red:#bd382b;--green:#234b38;--gold:#d9a441}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#f7f4ecef;backdrop-filter:blur(14px);border-bottom:1px solid #e7e0d4}.nav{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:10px;font-family:Georgia,serif;font-size:25px;font-weight:700;letter-spacing:-.7px}.brand-mark{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--red);color:white;font-size:20px}.navlinks{display:flex;gap:28px;align-items:center;font-size:14px;font-weight:650}.navlinks a:hover{color:var(--red)}.nav-cta,.btn{background:var(--red);color:white;padding:13px 20px;border-radius:999px;font-weight:750;display:inline-flex;align-items:center;justify-content:center;border:0;cursor:pointer}.nav-cta:hover,.btn:hover{background:#982b22;transform:translateY(-1px)}.menu-toggle{display:none;background:none;border:0;font-size:25px}
+.hero{padding:54px 0 70px}.hero-grid{display:grid;grid-template-columns:1fr 1.04fr;gap:48px;align-items:center}.eyebrow{color:var(--red);font-size:12px;font-weight:850;letter-spacing:2.2px;text-transform:uppercase}.hero h1{font:clamp(48px,6vw,78px)/.98 Georgia,serif;letter-spacing:-3px;margin:18px 0}.hero h1 em{color:var(--red);font-weight:400}.lead{font-size:17px;line-height:1.7;color:var(--muted);max-width:480px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0}.btn.secondary{background:transparent;color:var(--green);border:1px solid #b9c7b9}.meta{display:flex;gap:20px;flex-wrap:wrap;color:var(--muted);font-size:13px}.meta strong{color:var(--ink)}.hero-art{min-height:500px;border-radius:10px 150px 10px 10px;overflow:hidden;position:relative;background:radial-gradient(circle at 60% 40%,#e6b76b 0 7%,transparent 7.5%),radial-gradient(circle at 34% 55%,#a92e22 0 4%,transparent 4.5%),radial-gradient(circle at 68% 70%,#477344 0 3%,transparent 3.5%),radial-gradient(circle at 52% 48%,#f3d79b 0 35%,#d28c43 36% 39%,#7e3d23 40% 42%,transparent 43%),linear-gradient(135deg,#273e2e,#15251c);box-shadow:0 24px 60px #3b2a1e25}.hero-art:before{content:"";position:absolute;inset:8%;border:1px solid #fff8;border-radius:50%;transform:rotate(-14deg)}.hero-stamp{position:absolute;right:24px;bottom:24px;background:var(--paper);padding:18px 22px;border-radius:4px;box-shadow:0 8px 25px #0002;font:italic 18px Georgia,serif}.hero-stamp b{display:block;font:800 11px system-ui;letter-spacing:1.5px;color:var(--red);margin-bottom:4px}
+.section{padding:76px 0}.section.white{background:var(--paper)}.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:32px}.section h2{font:clamp(34px,4vw,48px)/1.05 Georgia,serif;letter-spacing:-1.4px;margin:10px 0}.section-sub{color:var(--muted);line-height:1.65;max-width:510px;margin:0}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.food-card{background:white;border:1px solid #ece5d9;border-radius:8px;overflow:hidden}.food-art{height:190px;display:grid;place-items:center;font-size:82px;background:linear-gradient(135deg,#e9d7b7,#f4ead8)}.food-card:nth-child(2) .food-art{background:linear-gradient(135deg,#d9e1c9,#f3e9d5)}.food-card:nth-child(3) .food-art{background:linear-gradient(135deg,#e8c5a9,#f5e5d3)}.food-info{padding:20px}.food-top{display:flex;justify-content:space-between;gap:12px;align-items:center}.food-top h3{font:23px Georgia,serif;margin:0}.price{font-weight:800;color:var(--red);white-space:nowrap}.food-info p{color:var(--muted);font-size:13px;line-height:1.6;margin:10px 0 0}.notice{font-size:12px;color:#777;margin-top:18px}
+.story{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center}.story-art{height:390px;background:linear-gradient(145deg,#284a36,#17291f);border-radius:8px 100px 8px 8px;display:grid;place-items:center;color:#f8edda;font:italic 36px Georgia,serif;text-align:center;padding:35px}.story-copy p{color:var(--muted);line-height:1.8}.pill{display:inline-block;padding:8px 12px;background:#e8eee5;color:var(--green);border-radius:30px;font-size:12px;font-weight:800}
+.visit{background:var(--green);color:#fff}.visit .section-sub{color:#d1dbd1}.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}.visit-panel{padding:30px;background:#ffffff12;border:1px solid #ffffff2a;border-radius:8px}.visit-panel p{color:#e0e8df;line-height:1.7}.visit .btn{background:#f5eee0;color:var(--green)}.visit .btn.secondary{background:transparent;color:white;border-color:#ffffff66}.visit .eyebrow{color:#e7bc72}
+footer{padding:28px 0;background:#17271e;color:#c7d0c7;font-size:12px}.footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footer-brand{font:22px Georgia,serif;color:white}
+@media(max-width:760px){.navlinks{display:none;position:absolute;top:76px;left:0;right:0;background:var(--cream);padding:20px 5%;flex-direction:column;align-items:flex-start;border-bottom:1px solid #e7e0d4}.navlinks.open{display:flex}.menu-toggle{display:block}.nav-cta{display:none}.hero{padding:34px 0 48px}.hero-grid,.story,.visit-grid{grid-template-columns:1fr;gap:30px}.hero-art{min-height:330px;border-top-right-radius:100px}.cards{grid-template-columns:1fr}.section{padding:55px 0}.section-head{display:block}.story-art{height:280px}.meta{gap:12px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#home"><span class="brand-mark">P</span> Pizza Diavolo</a>
+<nav class="navlinks" id="navlinks"><a href="#home">Home</a><a href="#menu">Menu</a><a href="#story">Our story</a><a href="#visit">Find us</a></nav>
+<a class="nav-cta" href="#visit">Visit us <span aria-hidden="true"> ↗</span></a>
+<button class="menu-toggle" aria-label="Open navigation" onclick="document.getElementById('navlinks').classList.toggle('open')">☰</button>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+<div><div class="eyebrow">Italian restaurant · Budhanilkantha</div><h1>A little taste of <em>Italy.</em></h1>
+<p class="lead">Good food, warm company and a table worth gathering around. Discover Pizza Diavolo in Budhanilkantha.</p>
+<div class="hero-actions"><a class="btn" href="#menu">Explore the menu</a><a class="btn secondary" href="#visit">Get directions ↗</a></div>
+<div class="meta"><span><strong>Italian</strong> cuisine</span><span><strong>Rs 500–1,000</strong> · price range shown on listing</span><span><strong>Budhanilkantha</strong>, Kathmandu</span></div>
+</div>
+<div class="hero-art" role="img" aria-label="Stylised Italian pizza illustration"><div class="hero-stamp"><b>MADE FOR SHARING</b>Buon appetito!</div></div>
+</div></section>
+<section class="section white" id="menu"><div class="wrap">
+<div class="section-head"><div><div class="eyebrow">Something delicious</div><h2>A menu made to enjoy.</h2><p class="section-sub">A preview layout for the restaurant’s menu. Add the confirmed dishes, descriptions and prices before publishing.</p></div></div>
+<div class="cards">
+<article class="food-card"><div class="food-art" aria-hidden="true">🍕</div><div class="food-info"><div class="food-top"><h3>Signature Pizza</h3><span class="price">Ask us</span></div><p>Freshly prepared pizza with a crisp base and delicious toppings.</p></div></article>
+<article class="food-card"><div class="food-art" aria-hidden="true">🍝</div><div class="food-info"><div class="food-top"><h3>Italian Pasta</h3><span class="price">Ask us</span></div><p>A comforting Italian-inspired favourite, made for a satisfying meal.</p></div></article>
+<article class="food-card"><div class="food-art" aria-hidden="true">🥗</div><div class="food-info"><div class="food-top"><h3>Fresh Sides</h3><span class="price">Ask us</span></div><p>Round out your meal with a tasty side to share around the table.</p></div></article>
+</div><p class="notice">Menu items above are illustrative placeholders, not a verified restaurant menu.</p>
+</div></section>
+<section class="section" id="story"><div class="wrap story">
+<div class="story-art">Pizza<br>Diavolo<br><span style="font-size:15px;letter-spacing:3px">BUDHANILKANTHA</span></div>
+<div class="story-copy"><span class="pill">WELCOME TO PIZZA DIAVOLO</span><h2>Make room for good moments.</h2><p>Whether it’s a casual meal, a catch-up with friends or a family outing, Pizza Diavolo is a place to enjoy food and time together.</p><p>Visit us in Budhanilkantha, Kathmandu. We look forward to welcoming you.</p></div>
+</div></section>
+<section class="section visit" id="visit"><div class="wrap visit-grid">
+<div><div class="eyebrow">Come on over</div><h2>Find your way to Pizza Diavolo.</h2><p class="section-sub">Budhanilkantha, Kathmandu, Nepal</p><div class="hero-actions"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Pizza+Diavolo+Budhanilkantha+Kathmandu+Nepal" target="_blank" rel="noopener">Open in Google Maps ↗</a></div></div>
+<div class="visit-panel"><div class="eyebrow">Plan your visit</div><h3 style="font:28px Georgia,serif;margin:12px 0">Pizza Diavolo</h3><p>Italian restaurant<br>Budhanilkantha, Kathmandu, Nepal</p><p>For the latest opening hours, menu and reservations, please check directly with the restaurant.</p><a class="btn secondary" href="https://www.google.com/maps/search/?api=1&query=Pizza+Diavolo+Budhanilkantha+Kathmandu+Nepal" target="_blank" rel="noopener">View location ↗</a></div>
+</div></section>
+</main>
+<footer><div class="wrap footer-row"><div class="footer-brand">Pizza Diavolo</div><div>Budhanilkantha · Kathmandu · Nepal</div><div>Website concept preview · Details to be confirmed by the restaurant</div></div></footer>
+</body></html>
